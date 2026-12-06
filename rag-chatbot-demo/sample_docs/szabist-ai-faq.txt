@@ -1,0 +1,9 @@
+SZABIST Hyderabad - BS Artificial Intelligence FAQ
+
+The BS Artificial Intelligence program at SZABIST Hyderabad started with its first batch in 2023. The program is 4 years, 8 semesters.
+
+Core courses include Artificial Intelligence, Programming Fundamentals for AI, Machine Learning, Natural Language Processing, Computer Vision, Databases, Speech Processing, Artificial Neural Networks, Data Mining, and Software Engineering.
+
+Students learn Python, scikit-learn, PyTorch, SQL, LangChain, and FastAPI. Final Year Projects are completed in the 7th and 8th semesters.
+
+Classes are held at the SZABIST Hyderabad campus. For admissions, students need intermediate (FSc / ICS) with at least 50 percent marks, and must pass the SZABIST entry test and interview.
