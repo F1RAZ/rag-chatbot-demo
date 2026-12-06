@@ -1,0 +1,20 @@
+Green Valley University - Admission and Hostel Test Document
+Use this file to test the RAG chatbot. Upload it in the sidebar, click Rebuild index, then ask the questions below.
+
+ADMISSIONS
+Admissions for Spring 2027 close on 15 January 2027. Late applications are not accepted.
+Applicants need at least 50 percent marks in Intermediate to apply for BS programs.
+The entry test is on 22 January 2027 at 10am in the main campus hall.
+
+HOSTEL
+Hostel fee is Rs 12,000 per month, including mess charges.
+Hostel rooms are shared by 2 students. Single rooms cost Rs 18,000 per month.
+Hostel gates close at 10pm every night. Students must return before 10pm.
+
+LIBRARY AND SCHOLARSHIP
+The central library is open from 8am to 10pm, Monday to Saturday. It is closed on Sunday.
+Students with a CGPA of 3.5 or above get a 50 percent tuition fee scholarship.
+Students with a CGPA of 3.0 to 3.49 get a 25 percent tuition fee scholarship.
+
+CONTACT
+For admissions, email admissions@greenvalley.edu.pk or call 022-1234567.
